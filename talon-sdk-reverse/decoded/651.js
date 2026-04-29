@@ -1,0 +1,23 @@
+var _0x5853ea = require("./148.js");
+var _0x36b223 = require("./180.js");
+var _0x3939e8 = require("./812.js");
+module.exports = function (_0x423bf6) {
+  var _0x208e12;
+  for (var _0x4da093 = _0x423bf6 ? _0x423bf6.length : 0, _0x520977 = Array.apply(null, Array(256)).map(Number.prototype.valueOf, 0), _0x21e664 = new _0x36b223(), _0x39eeb0 = function (_0x3df9a5) {
+      if (_0x520977[_0x3df9a5]) {
+        _0x520977[_0x3df9a5]++;
+      } else {
+        _0x520977[_0x3df9a5] = 1;
+      }
+    }, _0x39de22 = 0; _0x39de22 < _0x4da093; _0x39de22++) {
+    var _0x1a3107 = _0x423bf6.charCodeAt(_0x39de22);
+    var _0x42d776 = _0x21e664.getPivot();
+    _0x21e664.put(_0x1a3107);
+    _0x208e12 = _0x21e664.getChecksum(_0x42d776, _0x208e12);
+    _0x21e664.getTripletHashes(_0x42d776).forEach(_0x39eeb0);
+  }
+  return function (_0x450402, _0x371a35, _0x3a8e8f) {
+    var _0x200004 = new _0x3939e8(_0x371a35);
+    return new _0x5853ea(_0x3a8e8f, _0x371a35, _0x450402, _0x200004);
+  }(_0x4da093, _0x520977, _0x208e12);
+};
